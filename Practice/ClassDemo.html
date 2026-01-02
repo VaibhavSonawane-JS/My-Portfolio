@@ -1,0 +1,89 @@
+<script>
+    // class Product
+    // {
+    //     id=1;
+    //     Name="TV";
+    //     Cities=["Delhi","Hyd"];
+    //     Rating={Rate:4.2};
+    // }
+
+    // let Obj=new Product();
+
+    // let ID= Obj.id;
+
+    // console.log(Obj.Name);
+
+
+    // class Demo
+    // {
+    //     static s=0;
+    //      n=0;
+    //     constructor(){
+    //        Demo.s=Demo.s+1;
+    //        this.n=this.n+1;
+    //     }
+
+    //     Print(){
+    //         document.write(`s=${Demo.s}, n=${this.n}<br>`);
+    //     }
+
+    // }
+
+
+    // let Obj1=new Demo();
+
+    // Obj1.Print();
+
+    // let Obj2=new Demo();
+    // Obj2.Print();
+
+    // let Obj3=new Demo();
+    // Obj3.Print();
+
+
+//     class Product{
+        
+//         Name="TV";
+//         #Price=45000;
+//         _stock=true;
+//     }
+    
+//     let obj=new Product();
+//    console.log(obj.Name);   //onj.Price is not accessible.  Priivate not accessible outside of class.
+
+
+//How property is mutable? using getter and setter
+
+var username=prompt("Enter usern name:")
+var role=  prompt("enter your role","User|Admin").toLocaleLowerCase();
+var ProductName=prompt("Enter new produt name:");
+
+class Product{
+    
+    _productName;
+
+    get ProductName(){
+        return this._productName;
+    }
+
+    set ProductName(newName){
+        
+        if(role==="admin"){
+            this._productName=newName;
+        }
+
+        else{
+            document.write(`Hello ${username}, you are  not authprized to chnage ProductName`);
+        }
+    }
+
+}
+
+let Obj=new Product();
+
+Obj.ProductName=ProductName;
+if(Obj.ProductName){
+    document.write(`Product Name:${Obj.ProductName}`);
+}
+
+</script>

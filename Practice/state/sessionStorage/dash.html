@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function bodyload(){
+
+            setTimeout(()=>{
+                alert("Your session timed out");
+                location.href='./login.html'
+            },10000)
+            
+            if(sessionStorage.getItem("uname")===null){
+                location.href='./login.html';
+            }
+            else{
+                document.getElementById("lblName").innerHTML=sessionStorage.getItem("uname");
+            }
+        }
+
+
+        function LogoutClick(){
+            sessionStorage.removeItem("uname");
+            location.href='./login.html'
+        }
+    </script>
+</head>
+<body onload="bodyload()">
+    <span id="lblName"></span><span>-Dashboard</span> <button onclick="LogoutClick()">Logout</button>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function InsertClick(...product){
+              
+            var [id,name, price, cities,rating]=product;
+
+            console.log(`ID:${id},Name:${name},Price:${price}, cities:${cities},Rate:${rating.Rate }`);
+
+        }
+    </script>
+</head>
+<body>
+    <button id="insert" onclick="InsertClick(1,'TV',45000,['Delhi','Hyd'],{Rate:4})">Insert</button>
+</body>
+</html>

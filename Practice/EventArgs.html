@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">  
+    <title>Document</title>
+    <script>
+        function Player(obj){
+            var para=document.querySelector("p");
+
+              switch(obj.name){
+                case "Play": para.innerHTML="Play CLikced";
+                break;
+                case "Pause":para.innerHTML="Pause Cliked";
+                break;
+                case "Stop":para.innerHTML="Stop Clicked";
+                break;
+              }
+        }
+    </script>
+</head>
+<body>
+    <button class="bi bi-play" onclick="Player(this)" name="Play"  ></button>
+    <button class="bi bi-pause" onclick="Player(this)" name="Pause"></button>
+    <button class="bi bi-stop" onclick="Player(this)" name="Stop"></button>
+    <p></p>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <script>
+            function bodyload(){
+            if(location.search===''){
+                location.href="./login.html";
+            } 
+            else{
+               var params=new URLSearchParams(location.search);
+                document.getElementById("lblName").innerHTML=params.get("uname").toUpperCase();
+           
+            }   
+            }
+        </script>
+    </head>
+    <body onload="bodyload()">
+         <h2>
+            <span id="lblName"></span><span>-Dashbord</span>
+            <button onclick="SignoutClick()">Signout</button>
+         </h2>
+    </body>
+</html>

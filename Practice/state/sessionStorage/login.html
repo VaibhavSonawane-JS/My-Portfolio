@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function LoginClick(){
+        sessionStorage.setItem("uname",document.getElementById("txtName").value);
+        location.href="./dash.html";
+    }
+    </script>
+</head>
+<body>
+    <h2>Login</h2>
+    User Name:<input type="text" id="txtName"><button onclick="LoginClick()">Login</button>
+</body>
+</html>
